@@ -5,3 +5,7 @@ port = 5432
 database = "reversegap"
 user = "postgres"
 password = "vers"
+streamlit
+pandas
+sqlalchemy
+psycopg2-binary
